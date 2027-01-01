@@ -6,4 +6,4 @@ GitHub Pages publishes the root of `main`. Keep `CNAME` set to `yuniel.me` when 
 
 ## Adding an entry
 
-In `index.html`, copy the `details` block for Unrecorded into the relevant section. Give it a unique ID, edit the title and short introduction in `summary`, then replace the paragraphs below it. Remove the empty message when adding the first entry to a section.
+Only Projects uses expandable entries. Copy the `details` block for Unrecorded in `index.html` to add a project. For Companies and Things I would love to learn, copy an `article` from the learning section so the full description stays visible. Give the entry a unique ID and remove the empty message when adding the first entry to a section.
