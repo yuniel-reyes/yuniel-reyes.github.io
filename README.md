@@ -6,4 +6,4 @@ GitHub Pages publishes the root of `main`. Keep `CNAME` set to `yuniel.me` when 
 
 ## Adding an entry
 
-Only Projects uses expandable entries. Copy the `details` block for Unrecorded in `index.html` to add a project. For Companies and Things I would love to learn, copy an `article` from the learning section so the full description stays visible. Give the entry a unique ID and remove the empty message when adding the first entry to a section.
+Only Projects uses expandable entries. Copy the `details` block for Unrecorded in `index.html` to add a project. Keep company descriptions visible. Add each learning goal as a short `li` in the learning list. Give each entry a unique ID.
