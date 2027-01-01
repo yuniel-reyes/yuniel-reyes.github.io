@@ -1,4 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="6" fill="#1247a4"/>
-  <path d="M5 6h6l5 9 5-9h6l-8.5 14v6h-5v-6z" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 627 627" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>Several lives</title>
+<defs><path id="face" d="M94 558Q135 452 121 443C79 446 65 408 75 382C18 392 2 319 51 303C16 284 24 237 67 236C96 235 87 195 56 214C41 182 91 139 139 157C181 172 190 112 143 135C142 107 215 82 222 144C262 111 307 143 294 183C326 220 288 255 269 246C291 219 257 196 240 212C277 231 242 254 276 276L328 305Q345 313 327 331Q317 344 335 351Q342 355 336 365Q345 371 338 379Q336 387 349 401C375 447 303 446 279 477Q268 491 242 558Z"/></defs>
+<path fill="#0024cf" d="M0 0H627V627H0Z"/>
+<use xlink:href="#face" fill="#0b0b0d" transform="translate(243 -77) scale(1 1.138)"/>
+<use xlink:href="#face" fill="#8099fc" transform="translate(124 -44) scale(1 1.079)"/>
+<use xlink:href="#face" fill="#fdf2d9"/>
 </svg>
